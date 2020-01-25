@@ -1,1 +1,1 @@
-Welcome to the github.io wiki!
+Welcome to the Fukuchan(github.io) wiki!
